@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: loan-decision-engine
+
+server:
+  port: ${SERVER_PORT:8080}
+
+app:
+  cors:
+    allowed-origin: ${APP_CORS_ALLOWED_ORIGIN:http://localhost}
