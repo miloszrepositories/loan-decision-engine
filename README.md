@@ -176,3 +176,15 @@ npm run test
 
 - Add alternative offer selection strategies alongside the current selected-period-first strategy. For example, the project could support a global-best-offer strategy, shortest-period-first strategy, or strategy selection based on product rules or configuration.
 - Replace mocked customer data with real external data sources. The current provider abstraction already makes it possible to swap hardcoded profiles for registry, credit bureau, or internal customer-profile integrations without changing the controller or core decision flow.
+
+## 👤 Maintainer
+
+**Milosz Podsiadly**  
+📧 [m.podsiadly99@gmail.com](mailto:m.podsiadly99@gmail.com)  
+🔗 [GitHub – MiloszPodsiadly](https://github.com/MiloszPodsiadly)
+
+---
+
+## 🪪 License
+
+Licensed under the [MIT License](https://opensource.org/licenses/MIT).
